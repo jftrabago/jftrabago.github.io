@@ -128,8 +128,10 @@ ul.news > li { margin-bottom: 0.9rem; }
 .pub .refs em { font-style: italic; }
 .pub .links   { order: 4; color: var(--link); font-size: 0.9rem; margin-top: 0.2rem; }
 
+/*===============================================*/
 /* automatic reverse numbering: [N] down to [1] */
-body { counter-reset: pub-num 30; }  /* <-- set to (number of publications + 1) */
+body { counter-reset: pub-num 32; }  /* <-- set to (number of publications + 1) */
+/*===============================================*/
 
 .pub { counter-increment: pub-num -1; }
 .pub .title::before {
@@ -406,12 +408,27 @@ footer {
     <a target="_blank" rel="noopener noreferrer" href="https://zbmath.org/authors/?q=ai:rabago.julius-fergy-tiongson">zbMATH</a>
   </p>
 
-  <h3>Preprints</h3>
+  <h3>Preprints and Manuscripts in Preparation</h3>
+  <p class="pub">
+    <span class="authors">K. S. Putri, N. Kolbe, <span class="me">J. F. T. Rabago</span> and H. Notsu</span>
+    <span class="title">TBD</span>
+    <span class="links">[PDF] · arXiv · doi</span>
+  </p>
+  
+  
+  <p class="pub">
+    <span class="authors">S. Alfat, M. Bene&#353;, M. Kimura and <span class="me">J. F. T. Rabago</span></span>
+    <span class="title">TBD</span>
+    <span class="links">[PDF] · arXiv · doi</span>
+  </p>
+  
+  
   <p class="pub">
     <span class="authors">M. Essahraoui, E. Cherrat, L. Afraites, and <span class="me">J. F. T. Rabago</span></span>
     <span class="title">TBD</span>
     <span class="links">[PDF] · arXiv · doi</span>
   </p>
+  
   
   <p class="pub">
     <span class="authors"><span class="me">J. F. T. Rabago</span> and H. Notsu</span>
